@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Ali ❤️</title>
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #800020; /* Mehroon */
+    color: white;
+}
+
+/* PASSWORD SCREEN */
+#passwordScreen {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: #800020;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+#passwordScreen input {
+    padding: 10px;
+    font-size: 18px;
+    margin-top: 10px;
+    border-radius: 8px;
+    border: none;
+}
+
+#passwordScreen button {
+    padding: 10px 20px;
+    margin-top: 10px;
+    font-size: 18px;
+    cursor: pointer;
+    border-radius: 8px;
+    border: none;
+    background-color: pink;
+}
+
+/* MAIN CONTENT */
+#mainContent {
+    display: none;
+    padding: 20px;
+}
+
+/* Paragraph Sections */
+.section {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 80%;
+    margin: 40px auto;
+    flex-wrap: wrap;
+}
+
+.section:nth-child(even) {
+    flex-direction: row-reverse;
+}
+
+.section .text {
+    width: 55%;
+    font-size: 18px;
+    text-align: left;
+    line-height: 1.5;
+}
+
+.section img {
+    width: 35%;
+    border-radius: 15px;
+    margin-top: 10px;
+}
+
+/* Final big paragraph */
+.final-paragraph {
+    width: 80%;
+    margin: 50px auto;
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+/* Gift Section */
+h2 {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.gift {
+    background: #800020;
+    color: white;
+    padding: 15px;
+    margin: 10px auto;
+    border-radius: 10px;
+    cursor: pointer;
+    width: 80%;
+    font-size: 16px;
+}
+
+/* YES / NO Buttons */
+#yesBtn {
+    padding: 15px 30px;
+    font-size: 22px;
+    background: #800020;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    position: relative;
+    margin: 50px auto;
+    display: block;
+}
+
+#noBtn {
+    padding: 15px 30px;
+    font-size: 22px;
+    background: white;
+    color: black;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    margin: 20px auto;
+    display: block;
+}
+
+/* Audio */
+audio {
+    display: none;
+}
+</style>
+</head>
+<body>
+
+<!-- PASSWORD SCREEN -->
+<div id="passwordScreen">
+    <h2>Enter Password 💌</h2>
+    <input type="password" id="passwordInput" placeholder="Enter Password">
+    <button onclick="checkPassword()">Enter</button>
+</div>
+
+<!-- MAIN CONTENT -->
+<div id="mainContent">
+
+<h1 style="text-align:center; font-size:45px;">Hey Ali Hassan ❤️</h1>
+
+<!-- Paragraphs with right side images -->
+<div class="section">
+    <div class="text">
+Hey Ali..............❤️I love you more than anyone could😭I will love you more than anyone😭The moment I saw you...................I hated you so much without a reason, When you were talk I was just think "When will he shut the fuck his mouth"
+    </div>
+    <img src="pic1.jpg" alt="Ali">
+</div>
+
+<div class="section">
+    <div class="text">
+But now I thinks "ye bolte huay hi acha lgta hay"😭💝 I hated you without a reason I didn't Liked your presence😌
+    </div>
+    <img src="pic2.jpg" alt="Ali">
+</div>
+
+<div class="section">
+    <div class="text">
+But things Turn out..Time can change everything😭Before i fight over little thing but now I let everything go😭I started to love you😭 When I saw that you care alot about me
+    </div>
+    <img src="pic3.jpg" alt="Ali">
+</div>
+
+<div class="section">
+    <div class="text">
+My heart started to melt for you🫠 When I saw how loyal you are, My heart started to melt for you And Even Now I crave for you, For your attention, For your Time and you give me everything (Be positive🙂I am talking about time,Loyalty,attention,Love and everything😭💜I Never thought that i would become this😭😭 from songs to Qawaliyan, from laughing at everything and everywhere to stop laughing even stop talking much. I never want to lose you😭You have become the part of my every morning ( I said morning) thought,My last thought, The dream i never want to forget, The hand I want to hold😭I never listened anyone the way i listened you,I never tell everything to anyone but You...........😭💞You're such a great part of my life💗 Whenever I think no one loves me but Then suddenly I remember you, Your way of talking,sharing,caring,loving with me is unforgettable.
+    </div>
+    <img src="pic4.jpg" alt="Ali">
+</div>
+
+<div class="section">
+    <div class="text">
+I never attached to anyone like this. You're such a loyal person but if you will change My heart will not able to trust anyone again......Not even my own self😭🧡
+    </div>
+    <img src="pic5.jpg" alt="Ali">
+</div>
+
+<div class="section">
+    <div class="text">
+I will support you in every condition and love your mom like my own mom, I know how much you love your Mom😭 I'm not that girl "Jo kehy gi maa ko chor do ya main unse larayian kru gi" I will take care of her like my own mom. I know Maa kia cheez hoti hy😭💖
+    </div>
+    <img src="pic6.jpg" alt="Ali">
+</div>
+
+<div class="section">
+    <div class="text">
+I ❤️ my special person more than words can say 🌹💖. Every time I see them, my heart skips a beat 💓✨. Their smile lights up my world 🌞😄, and their laughter is music to my ears 🎶😂. I think about them every moment ⏰💭, and my love grows stronger each day 🌱❤️. When they are near, I feel complete 🥰💫, and when they are far, I miss them deeply 😢💔. Their kindness touches my soul 🌸🤗, and their eyes shine like stars ✨👀. I love holding their hand 🤝💖 and feeling their warmth 🔥💑. They are my best friend 👯‍♂️💞, my partner in crime 🕵️‍♂️💥, and my forever love 🌹💍. Every hug from them feels like home 🏡🤗, and every kiss makes my heart melt 💋💖. I love how they make me laugh 😂❤️ and how they always understand me 🧠💝. Their voice is my favorite sound 🎵👂, and their presence is my favorite place 🌟🏠. I dream about our future together 🌈💑 and cherish every memory we make 📸💕. They inspire me to be better 💪🌹 and fill my life with happiness 😄💫. I want to protect them 🛡️💖, support them 🤝🌸, and love them endlessly ♾️💓. Every little thing about them fascinates me 🌟😍, from their quirks 🤪💞 to their gentle heart 💖🌼. I promise to stand by them through thick and thin 🌧️☀️💑. My love for them is infinite ♾️❤️, and I am grateful every day 🙏💫 for having them in my life 🌹🥰. They are my sunshine 🌞💛, my moon 🌙✨, and all my stars 🌟💖. Loving them feels like magic 🪄💞, and I never want this feeling to end ❣️🧡. My heart belongs to them completely 💓🏹, and I am proud to call them mine 💖🌸. With them, life is beautiful 🌹🌈💞, and I cannot imagine a day without them 💖🥰. I love them more than anything in this world 🌎💓, now and forever ♾️❤️💫.
+    </div>
+    <img src="pic7.jpg" alt="Ali">
+</div>
+
+<!-- Gift Messages -->
+<h2>My Favourite Messages of Yours 🎁</h2>
+<div id="gifts"></div>
+
+<!-- Last Paragraph -->
+<div class="final-paragraph">
+When we will get married and then you feel low, I will never let happening this😭❤️‍🔥I will hug You like my kid😭💟 You're my comfort zone ❤️I have done so many bad things but you didn't leave me.I block you, I tease you But trust me I never stopped loving you😭.....................I love you so much and I never want to lose you😭❤️
+IF I COULD PUT ⭐ EACH TIME YOU CROSSED BY MINE, THE COSMOS 🌌 WOULD BE JEALOUS 😏 OF THE GALAXY 🌟 I MADE 💖✨
+I LOVE YOU SO MUCH 😭❤️
+</div>
+
+<!-- YES / NO Buttons -->
+<button id="yesBtn">YES 😘</button>
+<button id="noBtn">NO 😢</button>
+
+<!-- Background Music -->
+<audio autoplay loop>
+  <source src="love.mp3" type="audio/mp3">
+</audio>
+
+</div> <!-- mainContent end -->
+
+<script>
+// PASSWORD CHECK
+function checkPassword() {
+    let pass = document.getElementById("passwordInput").value;
+    if(pass === "0515") {
+        document.getElementById("passwordScreen").style.display = "none";
+        document.getElementById("mainContent").style.display = "block";
+    } else {
+        alert("Wrong Password 😜");
+    }
+}
+
+// GIFT MESSAGES
+let messages = [
+"Or jab papa se bat kr rhi thin to ama kehti ye HADIA🎀 ke piche pagal hai uske beghair nhi rha jana ali se",
+"Ye na ho kal is room me apko uthane ki planninig chal rhi ho",
+"assa tereko pyar krede aan😭❤️",
+"Ap bohat ziada achi hain..!!!🥺🥹😭",
+"Allah Hafiz.!! Maa ji.!! Take care a lot..! 🥹🥹🥹",
+"But ap sath hon to har problem solve kr leta hon mein.!!!",
+"Maa ji..!! 😭❤️"
+];
+
+let giftContainer = document.getElementById("gifts");
+messages.forEach(msg => {
+    let div = document.createElement("div");
+    div.className = "gift";
+    div.innerHTML = "🎁 Click to Open";
+    div.onclick = function() { this.innerHTML = msg; };
+    giftContainer.appendChild(div);
+});
+
+// YES BUTTON MOVING
+let yesBtn = document.getElementById("yesBtn");
+yesBtn.addEventListener("mouseover", function() {
+    let x = Math.random() * 300 - 150;
+    let y = Math.random() * 200 - 100;
+    yesBtn.style.transform = `translate(${x}px, ${y}px)`;
+});
+</script>
+
+</body>
+</html>
